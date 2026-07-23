@@ -19,9 +19,11 @@ Unlike most engineers who only look at code, I come from a background that spans
 ## What I work with
 
 - **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3
-- **Frontend:** Next.js, React.js, Tailwind CSS, shadcn/ui
-- **Backend & Database:** Node.js, Express.js, Prisma ORM, PostgreSQL, MongoDB, Zod
-- **DevOps & Workflow:** Docker, Git, GitHub, REST APIs
+- **Frontend Development:** Next.js (App Router), React, CSS Modules, Tailwind CSS, shadcn/ui, Recharts, React Hook Form
+- **Backend & Security:** Node.js, Express 5, PASETO Auth, REST APIs, Zod, Rate Limiting, Node-Cron, Resend
+- **Databases & Document Engines:** PostgreSQL (Neon Cloud), Prisma ORM, MongoDB, ExcelJS, PapaParse, PDFKit, Multer
+- **AI Integration:** Google Gemini AI SDK (`@google/genai`), Secure Server Gateways, Automated Categorization Engine
+- **DevOps & Workflow:** Docker, Docker Compose, Git, GitHub, Linux
 - **Growth & Analytics:** Google Analytics (GA4), Meta Ads Manager, Google Tag Manager
 
 ---
